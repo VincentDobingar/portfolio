@@ -3,7 +3,7 @@ import Reveal from './Reveal.jsx'
 import { useLanguage } from '../i18n/LanguageContext.jsx'
 
 export default function Projects() {
-  const { t, content } = useLanguage()
+  const { t, content, lang, isDataAnalyst } = useLanguage()
   const { dataProjects, webProjects } = content
 
   return (
@@ -11,22 +11,26 @@ export default function Projects() {
       <div className="container">
         <Reveal>
           <p className="section-eyebrow">{t('projects.eyebrow')}</p>
-          <h2 className="section-title">{t('projects.dataTitle')}</h2>
-          <p className="section-subtitle">{t('projects.dataSubtitle')}</p>
+          <h2 className="section-title">{isDataAnalyst ? (lang === 'en' ? 'Selected Analytics Projects' : 'Sélection de projets analytiques') : t('projects.dataTitle')}</h2>
+          <p className="section-subtitle">{isDataAnalyst ? (lang === 'en' ? 'Professional delivery and training projects — SQL analysis, data reconciliation and dashboards.' : 'Réalisations professionnelles et projets de formation — analyse SQL, réconciliation et tableaux de bord.') : t('projects.dataSubtitle')}</p>
         </Reveal>
 
         <div className="grid grid-3">
           {dataProjects.map((p, i) => (
             <Reveal key={p.title} delay={i * 70}>
-              <a className="card project-card" href={p.url} target="_blank" rel="noreferrer">
+              <article className="card project-card">
                 <div className="project-card-top">
                   <span className="tag tag-accent">{p.stack}</span>
-                  <ExternalLink size={16} />
+                  {p.url && <ExternalLink size={16} />}
                 </div>
                 <h3>{p.title}</h3>
                 <p>{p.description}</p>
-                <span className="project-cta">{p.cta}</span>
-              </a>
+                {p.url ? (
+                  <a className="project-cta" href={p.url} target="_blank" rel="noreferrer">{p.cta}<span className="sr-only"> — {p.title}</span></a>
+                ) : (
+                  <span className="project-cta">{lang === 'en' ? 'Professional project · Internal platform' : 'Projet professionnel · Plateforme interne'}</span>
+                )}
+              </article>
             </Reveal>
           ))}
         </div>

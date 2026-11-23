@@ -11,7 +11,7 @@ export const profile = {
     "14 ans dans les télécoms et les services financiers digitaux. Je conçois les plateformes qui détectent la fraude, réconcilient les données des opérateurs et sécurisent les revenus — de Millicom Tigo au Tchad aux opérateurs Lumitel, Econet et Onatel au Burundi.",
   email: 'guiryambaye.vincent@gmail.com',
   phone: '+257 62 500 305',
-  location: 'Bujumbura, Burundi — Ouvert à la relocalisation (Tchad & Afrique)',
+  location: 'Bujumbura, Burundi — Disponible pour le travail à distance et ouvert à la relocalisation (Tchad, Afrique, international)',
   linkedin: 'https://linkedin.com/in/dobingarvincent',
   github: 'https://github.com/VincentDobingar',
   cvUrl: '/CV_Guiryambaye_Vincent_DOBINGAR_RevenueAssurance_Fraude.pdf',

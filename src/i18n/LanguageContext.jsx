@@ -4,7 +4,13 @@ import { getContent } from '../data/content.js'
 
 const LanguageContext = createContext(null)
 
+const params = new URLSearchParams(window.location.search)
+const isDataAnalyst = params.get('view') === 'data-analyst'
+
 function detectInitialLang() {
+  const requested = params.get('lang')
+  if (requested === 'fr' || requested === 'en') return requested
+  if (isDataAnalyst) return 'en'
   const saved = typeof window !== 'undefined' ? localStorage.getItem('lang') : null
   if (saved === 'fr' || saved === 'en') return saved
   if (typeof navigator !== 'undefined' && navigator.language?.toLowerCase().startsWith('fr')) {
@@ -22,6 +28,9 @@ export function LanguageProvider({ children }) {
   }, [lang])
 
   function setLang(next) {
+    const url = new URL(window.location.href)
+    url.searchParams.set('lang', next)
+    window.history.replaceState(null, '', url)
     setLangState(next)
   }
 
@@ -32,10 +41,10 @@ export function LanguageProvider({ children }) {
     return node ?? key
   }
 
-  const content = getContent(lang)
+  const content = getContent(lang, isDataAnalyst)
 
   return (
-    <LanguageContext.Provider value={{ lang, setLang, t, content }}>
+    <LanguageContext.Provider value={{ lang, setLang, t, content, isDataAnalyst }}>
       {children}
     </LanguageContext.Provider>
   )
