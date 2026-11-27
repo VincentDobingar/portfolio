@@ -32,12 +32,24 @@ export const cvOptions = [
     description: 'SQL, Power BI, Python, R — telecom, finance and humanitarian data',
     url: '/CV_Guiryambaye_Vincent_DOBINGAR_DataAnalyst_BI_EN.pdf',
   },
+  {
+    key: 'it-project',
+    label: 'Resume — Lead IT Project Manager (MFS)',
+    description: 'Mobile Money IT project management, solution architecture, RFP and vendors, team leadership',
+    url: '/CV_Guiryambaye_Vincent_DOBINGAR_Lead_IT_Project_MFS_EN.pdf',
+  },
+  {
+    key: 'software-lead',
+    label: 'Resume — Lead Software (Mobile Money & API)',
+    description: 'Mobile Money APIs and core platforms, full-stack, Agile Scrum, continuous integration, technical leadership',
+    url: '/CV_Guiryambaye_Vincent_DOBINGAR_Lead_Software_MoneyAPI_EN.pdf',
+  },
 ]
 
 export const highlights = [
   { icon: 'database', label: 'Revenue Assurance & fraud detection: RAFM platform, voice CDRs across 1+ billion rows' },
   { icon: 'shield', label: 'Multi-operator KYC/AML compliance (Lumitel, Econet, Onatel) and audit of transactional systems' },
-  { icon: 'users', label: 'PMP-certified project management, reporting to the Executive Committee' },
+  { icon: 'users', label: 'PMP-certified project management, leading a team of 6, requests for proposal (RFP) and reporting to the Executive Committee' },
   { icon: 'code', label: 'End-to-end full-stack platforms: React, Node.js, SQL Server, Oracle, PostgreSQL' },
 ]
 
@@ -56,11 +68,11 @@ export const skills = [
   },
   {
     category: 'Project Management',
-    items: ['PMP', 'Agile', 'Functional Analysis', 'IT Governance', 'Remote Coordination'],
+    items: ['PMP', 'Agile', 'Functional Analysis', 'Requests for Proposal (RFP)', 'Vendor Selection', 'Team Leadership', 'IT Governance', 'Remote Coordination'],
   },
   {
     category: 'Full-Stack Development',
-    items: ['React', 'Node.js', 'Express', 'REST API', 'GraphQL', 'WordPress'],
+    items: ['React', 'Node.js', 'Express', 'REST API', 'GraphQL', 'Continuous Integration & Testing', 'WordPress'],
   },
   {
     category: 'Databases & Security',
@@ -260,9 +272,12 @@ export const experience = [
     org: 'NP Holding — Telecommunications and Digital Financial Services, Bujumbura, Burundi',
     period: 'July 2023 — Present',
     points: [
+      'Manage a cross-functional team of 6 (IN, VAS, Revenue Assurance and developer profiles): work allocation, technical follow-up, objectives and skills development.',
+      'Support the company administrator in selecting solution vendors: screening, analysis and evaluation of technical proposals.',
       'Designed and led the ITS-RAFM platform (Revenue Assurance & Fraud Management): alarms, risk scoring, cross-operator revenue reconciliation, investigation cases and executive reporting.',
       'Built a KYC system centralizing Lumitel, Econet and Onatel subscribers: cross-operator reconciliation, risk scoring, compliance alerts and audit trail.',
       'Integrated SBC voice CDRs (Oracle tables of 1+ billion rows, ~1.1M failed calls/day): successful/failed views and exports, cutting load times from minutes to under a second.',
+      'Built security into the design and ran continuous integration testing on every delivered project.',
       'Oversaw VAS/MFS activities (wallet, USSD, agents and merchants, interoperability), reconciled operator files, built Power BI/DAX dashboards and reported to the Executive Committee.',
     ],
   },
@@ -272,8 +287,8 @@ export const experience = [
     period: '2023 — Present',
     points: [
       'Designed complete web platforms (frontend, backend, REST APIs, databases, admin interfaces) for institutions and SMEs.',
-      'Gathered requirements and drafted functional and technical specifications; ran Agile project management (sprints, backlog).',
-      'Application security (authentication, CORS, protected endpoints) and technical support in production.',
+      'Wrote requests for proposal (RFP), gathered requirements and drafted functional and technical specifications; ran Agile project management (sprints, backlog).',
+      'Application security (authentication, CORS, protected endpoints), continuous integration testing and technical support in production.',
     ],
   },
   {
@@ -322,6 +337,8 @@ export const experience = [
     period: '2017 — Present',
     points: [
       'Founded and managed a consulting firm providing digital and data-driven solutions for SMEs.',
+      'Lead a cross-functional team of consultants (digital technology, sales, marketing, accounting).',
+      'Write requests for proposal (RFP) and design the technical architecture of client solutions.',
       'Designed digital transformation and organizational performance monitoring systems.',
       'Developed organizational performance monitoring frameworks.',
     ],

@@ -10,17 +10,18 @@ import Contact from './components/Contact.jsx'
 import Footer from './components/Footer.jsx'
 
 export default function App() {
-  const { isDataAnalyst } = useLanguage()
+  const { isDataAnalyst, view } = useLanguage()
+  const projectsFirst = isDataAnalyst || view === 'software-lead'
   return (
     <>
       <Navbar />
       <main>
         <Hero />
-        {isDataAnalyst && <Projects />}
+        {projectsFirst && <Projects />}
         <About />
         <Skills />
         <Experience />
-        {!isDataAnalyst && <Projects />}
+        {!projectsFirst && <Projects />}
         <Education />
         <Contact />
       </main>

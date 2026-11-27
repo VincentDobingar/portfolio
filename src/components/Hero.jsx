@@ -3,7 +3,7 @@ import { ArrowRight, Download, MapPin, Github, Linkedin } from 'lucide-react'
 import { useLanguage } from '../i18n/LanguageContext.jsx'
 
 export default function Hero() {
-  const { t, content, lang, isDataAnalyst } = useLanguage()
+  const { t, content, lang, isDataAnalyst, view } = useLanguage()
   const { profile, cvOptions } = content
   const [imgError, setImgError] = useState(false)
   const nameParts = profile.name.split(' ')
@@ -15,8 +15,10 @@ export default function Hero() {
       <div className="container hero-inner">
         <div className="hero-text">
           <nav className="profile-switch" aria-label={lang === 'en' ? 'Portfolio focus' : 'Profil du portfolio'}>
-            <a href={`?view=revenue-assurance&lang=${lang}`} aria-current={!isDataAnalyst ? 'page' : undefined}>Revenue Assurance</a>
+            <a href={`?view=revenue-assurance&lang=${lang}`} aria-current={!view ? 'page' : undefined}>Revenue Assurance</a>
             <a href="?view=data-analyst&lang=en" aria-current={isDataAnalyst ? 'page' : undefined}>Data Analyst · EN</a>
+            <a href={`?view=it-project-manager&lang=${lang}`} aria-current={view === 'it-project-manager' ? 'page' : undefined}>Lead IT Project · MFS</a>
+            <a href={`?view=software-lead&lang=${lang}`} aria-current={view === 'software-lead' ? 'page' : undefined}>Lead Software · API</a>
           </nav>
           <p className="eyebrow">{t('hero.eyebrow')}</p>
           <h1>{profile.name}</h1>
@@ -34,9 +36,9 @@ export default function Hero() {
             <a href="#projects" className="btn btn-primary">
               {isDataAnalyst ? (lang === 'en' ? 'View analytics projects' : 'Voir les projets analytiques') : t('hero.ctaProjects')} <ArrowRight size={16} />
             </a>
-            {isDataAnalyst ? (
+            {isDataAnalyst || content.focusCta ? (
               <a href={profile.cvUrl} download className="btn btn-ghost">
-                <Download size={16} /> {lang === 'en' ? 'Download Data Analyst CV' : 'Télécharger le CV Data Analyst'}
+                <Download size={16} /> {content.focusCta ?? (lang === 'en' ? 'Download Data Analyst CV' : 'Télécharger le CV Data Analyst')}
               </a>
             ) : (
               <a href="#contact" className="btn btn-ghost">{t('hero.ctaContact')}</a>

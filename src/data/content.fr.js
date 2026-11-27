@@ -32,12 +32,24 @@ export const cvOptions = [
     description: 'SQL, Power BI, Python, R — télécoms, finance et données humanitaires',
     url: '/CV_Guiryambaye_Vincent_DOBINGAR_DataAnalyst_BI.pdf',
   },
+  {
+    key: 'it-project',
+    label: 'CV — Lead IT Project Manager (MFS)',
+    description: 'Pilotage de projets SI Mobile Money, architecture de solutions, RFP et fournisseurs, management d\'équipe',
+    url: '/CV_Guiryambaye_Vincent_DOBINGAR_Lead_IT_Project_MFS.pdf',
+  },
+  {
+    key: 'software-lead',
+    label: 'CV — Lead Software (Mobile Money & API)',
+    description: 'API et plateformes core Mobile Money, full-stack, Agile Scrum, intégration continue, leadership technique',
+    url: '/CV_Guiryambaye_Vincent_DOBINGAR_Lead_Software_MoneyAPI.pdf',
+  },
 ]
 
 export const highlights = [
   { icon: 'database', label: 'Revenue Assurance & détection de fraude : plateforme RAFM, CDR voix sur plus d\'1 milliard de lignes' },
   { icon: 'shield', label: 'Conformité KYC/AML multi-opérateurs (Lumitel, Econet, Onatel) et audit des systèmes transactionnels' },
-  { icon: 'users', label: 'Gestion de projet certifiée PMP, reporting au Comité de Direction' },
+  { icon: 'users', label: 'Gestion de projet certifiée PMP, management d\'une équipe de 6 personnes, appels d\'offres (RFP) et reporting au Comité de Direction' },
   { icon: 'code', label: 'Plateformes full-stack de bout en bout : React, Node.js, SQL Server, Oracle, PostgreSQL' },
 ]
 
@@ -56,11 +68,11 @@ export const skills = [
   },
   {
     category: 'Gestion de projet',
-    items: ['PMP', 'Agile', 'Analyse fonctionnelle (MOA)', 'Gouvernance IT', 'Coordination à distance'],
+    items: ['PMP', 'Agile', 'Analyse fonctionnelle (MOA)', 'Appels d\'offres (RFP)', 'Sélection des fournisseurs', 'Management d\'équipe', 'Gouvernance IT', 'Coordination à distance'],
   },
   {
     category: 'Développement Full-Stack',
-    items: ['React', 'Node.js', 'Express', 'API REST', 'GraphQL', 'WordPress'],
+    items: ['React', 'Node.js', 'Express', 'API REST', 'GraphQL', 'Intégration & tests continus', 'WordPress'],
   },
   {
     category: 'Bases de données & Sécurité',
@@ -260,9 +272,12 @@ export const experience = [
     org: 'NP Holding — Télécommunications et Services Financiers Digitaux, Bujumbura, Burundi',
     period: 'Juillet 2023 — Présent',
     points: [
+      "Management d'une équipe pluridisciplinaire de 6 personnes (profils IN, VAS, Revenue Assurance et développeurs) : répartition des activités, suivi technique, objectifs et montée en compétence.",
+      "Appui à l'administrateur dans la sélection des fournisseurs de solutions : tri, analyse et évaluation des propositions techniques.",
       "Conception et pilotage de la plateforme ITS-RAFM (Revenue Assurance & Fraud Management) : alarmes, scoring de risque, réconciliation des revenus entre opérateurs, dossiers d'investigation et reporting exécutif.",
       "Mise en place d'un système KYC centralisant les abonnés de Lumitel, Econet et Onatel : réconciliation croisée, scoring de risque, alertes de conformité et piste d'audit.",
       "Intégration des CDR voix du SBC (tables Oracle de plus d'1 milliard de lignes, ~1,1 M d'appels échoués/jour) : vues réussis/échoués et exports, avec un affichage ramené de plusieurs minutes à moins d'une seconde.",
+      "Intégration des exigences de sécurité dès la conception et tests d'intégration continus sur tous les projets livrés.",
       "Supervision des activités VAS/MFS (wallet, USSD, agents et marchands, interopérabilité), réconciliation des fichiers opérateurs, tableaux de bord Power BI/DAX et reporting au Comité de Direction.",
     ],
   },
@@ -272,8 +287,8 @@ export const experience = [
     period: '2023 — Présent',
     points: [
       "Conception de plateformes web complètes (frontend, backend, API REST, bases de données, interfaces d'administration) pour des institutions et PME.",
-      "Recueil des besoins, rédaction de cahiers des charges et spécifications fonctionnelles et techniques, gestion de projet Agile (sprints, backlog).",
-      "Sécurisation applicative (authentification, CORS, endpoints protégés) et support technique en production.",
+      "Rédaction d'appels d'offres (RFP), recueil des besoins, cahiers des charges et spécifications fonctionnelles et techniques, gestion de projet Agile (sprints, backlog).",
+      "Sécurisation applicative (authentification, CORS, endpoints protégés), tests d'intégration continus et support technique en production.",
     ],
   },
   {
@@ -322,6 +337,8 @@ export const experience = [
     period: '2017 — Présent',
     points: [
       "Création et direction d'un cabinet de conseil en solutions digitales et data pour PME.",
+      "Direction d'une équipe pluridisciplinaire de consultants (techniques digitaux, commerciaux, marketing, comptables).",
+      "Rédaction d'appels d'offres (RFP) et architecture technique des solutions clients.",
       'Conception de systèmes de transformation digitale et de suivi de la performance organisationnelle.',
       'Développement de cadres de suivi de la performance organisationnelle.',
     ],

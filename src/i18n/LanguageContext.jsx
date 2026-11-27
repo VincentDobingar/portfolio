@@ -5,7 +5,9 @@ import { getContent } from '../data/content.js'
 const LanguageContext = createContext(null)
 
 const params = new URLSearchParams(window.location.search)
-const isDataAnalyst = params.get('view') === 'data-analyst'
+const VIEWS = ['data-analyst', 'it-project-manager', 'software-lead']
+const view = VIEWS.includes(params.get('view')) ? params.get('view') : null
+const isDataAnalyst = view === 'data-analyst'
 
 function detectInitialLang() {
   const requested = params.get('lang')
@@ -41,10 +43,10 @@ export function LanguageProvider({ children }) {
     return node ?? key
   }
 
-  const content = getContent(lang, isDataAnalyst)
+  const content = getContent(lang, view)
 
   return (
-    <LanguageContext.Provider value={{ lang, setLang, t, content, isDataAnalyst }}>
+    <LanguageContext.Provider value={{ lang, setLang, t, content, isDataAnalyst, view }}>
       {children}
     </LanguageContext.Provider>
   )
